@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Signals</title>
+<style>
+:root {
+  --bg: #fff;
+  --fg: #111;
+  --muted: #555;
+  --accent: #1664d6;
+  --card: #f6f7f9;
+  --border: #e4e6ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121317;
+    --fg: #ececf1;
+    --muted: #9a9ca3;
+    --accent: #5ea0ff;
+    --card: #1c1e24;
+    --border: #2a2d35;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  font-size: 16px;
+  padding: 24px 16px 80px;
+}
+.wrap { max-width: 720px; margin: 0 auto; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
+.meta { color: var(--muted); font-size: 14px; }
+h2 { font-size: 20px; margin: 28px 0 10px; letter-spacing: -0.005em; }
+h3 { font-size: 17px; margin: 18px 0 6px; }
+p, li { color: var(--fg); }
+p { margin: 8px 0; }
+ul { padding-left: 22px; margin: 6px 0 12px; }
+li { margin: 3px 0; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 14px 0;
+  font-size: 15px;
+}
+.lang-switch {
+  display: inline-flex;
+  gap: 4px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px;
+  font-size: 13px;
+}
+.lang-switch a {
+  padding: 4px 12px;
+  border-radius: 999px;
+  color: var(--muted);
+}
+.lang-switch a.active {
+  background: var(--bg);
+  color: var(--fg);
+  font-weight: 600;
+}
+section { display: none; }
+section:target { display: block; }
+section#en { display: block; }
+section:target ~ section#en { display: none; }
+footer { margin-top: 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); padding-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Signals — Privacy Policy</h1>
+    <div class="meta">Last updated: 24 April 2026</div>
+    <div style="margin-top: 12px;">
+      <nav class="lang-switch">
+        <a href="#en" class="active">English</a>
+        <a href="#uk">Українська</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="en">
+    <p>This privacy policy describes how the <strong>Signals</strong> iOS application (“the App”) handles your information. The App is a real-time cryptocurrency market-signal utility that streams public exchange data and lets you configure filter rules with optional push notifications.</p>
+
+    <h2>1. Data we collect</h2>
+    <p>We collect the minimum amount of information required to operate the App.</p>
+    <ul>
+      <li><strong>Apple Push Notification service (APNs) device token.</strong> When you grant permission for notifications, iOS issues a device token. The App sends that token to our server so we can deliver push notifications when your filter rules trigger.</li>
+    </ul>
+    <div class="card">The APNs device token is linked to your device installation but is <strong>not</strong> used for tracking, analytics, advertising, profiling, or any secondary purpose. It is never sold or shared with third parties.</div>
+
+    <h2>2. Data stored locally on your device</h2>
+    <p>The App stores these preferences in iOS <code>UserDefaults</code> (they never leave your device):</p>
+    <ul>
+      <li>Selected UI language, theme, and data source.</li>
+      <li>Notification toggle state.</li>
+      <li>Your configured filter rules (mirrored to our server only for evaluation while notifications are enabled).</li>
+      <li>A flag recording whether you have seen the disclaimer and each version's release notes.</li>
+    </ul>
+
+    <h2>3. Data we do NOT collect</h2>
+    <ul>
+      <li>Name, email, phone number, or account identifiers.</li>
+      <li>Location, contacts, photos, calendar, files, or other personal content.</li>
+      <li>Browsing history or cross-app activity.</li>
+      <li>Financial account details or wallet addresses.</li>
+      <li>Device fingerprints, advertising identifiers, or IDFA.</li>
+    </ul>
+
+    <h2>4. How data is used</h2>
+    <ul>
+      <li>The APNs device token is used solely to deliver push notifications triggered by your filter rules.</li>
+      <li>Your filter rules are transmitted to our server so the rule engine can evaluate them against live market data. They are tied to your device token in server memory and are used only to trigger your own notifications.</li>
+      <li>We do not perform analytics, ad targeting, or behavioral profiling.</li>
+    </ul>
+
+    <h2>5. Third-party services</h2>
+    <ul>
+      <li><strong>Apple Push Notification service</strong> — delivers push notifications. Governed by Apple's privacy policy.</li>
+      <li><strong>Binance and MEXC public APIs</strong> — source of market data. We request public price, volume, and contract data from these APIs on our server. <strong>No personal information from you is transmitted to these services.</strong></li>
+    </ul>
+
+    <h2>6. Data retention</h2>
+    <p>Your APNs device token and filter rules are stored in server memory only while you have the App installed and notifications enabled. If you disable notifications or delete the App, the server stops attempting push delivery. Server-side storage is in-memory only; it is lost on any service restart and is never persisted to disk or a database.</p>
+
+    <h2>7. Your choices</h2>
+    <ul>
+      <li>Disable push notifications at any time in the App's settings or in the iOS system Settings.</li>
+      <li>Delete the App to revoke the device token and filter rules on the server.</li>
+      <li>Contact us (see below) to request deletion of any data we might still hold.</li>
+    </ul>
+
+    <h2>8. Children's privacy</h2>
+    <p>The App is not directed to children under 13 (16 in the EU) and we do not knowingly collect personal information from them.</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>If this policy changes materially we will update the "Last updated" date above and surface the change in the App. Continued use after an update indicates acceptance of the revised policy.</p>
+
+    <h2>10. Contact</h2>
+    <p>If you have questions about this policy or want to exercise any of the rights listed above, contact us at:</p>
+    <p><a href="mailto:nosalskyine@gmail.com">nosalskyine@gmail.com</a></p>
+  </section>
+
+  <section id="uk">
+    <p>Ця політика приватності описує, як застосунок <strong>Signals</strong> для iOS (далі — «Застосунок») поводиться з вашими даними. Застосунок — це утиліта для отримання сигналів із криптовалютних ринків у режимі реального часу на основі публічних даних бірж та налаштованих користувачем правил із опціональними push-сповіщеннями.</p>
+
+    <h2>1. Які дані ми збираємо</h2>
+    <p>Ми збираємо мінімальну кількість інформації, необхідну для роботи Застосунку.</p>
+    <ul>
+      <li><strong>Device token Apple Push Notification service (APNs).</strong> Коли ви дозволяєте сповіщення, iOS видає токен пристрою. Застосунок надсилає цей токен на наш сервер, щоб ми могли доставляти push-сповіщення, коли спрацьовують ваші фільтри.</li>
+    </ul>
+    <div class="card">APNs токен прив'язаний до встановлення застосунку на вашому пристрої, але <strong>не використовується</strong> для трекінгу, аналітики, реклами, профілювання або будь-якої вторинної мети. Він ніколи не продається та не передається третім сторонам.</div>
+
+    <h2>2. Дані, що зберігаються локально на пристрої</h2>
+    <p>Застосунок зберігає такі налаштування в <code>UserDefaults</code> iOS (вони ніколи не залишають ваш пристрій):</p>
+    <ul>
+      <li>Обрана мова інтерфейсу, тема та джерело даних.</li>
+      <li>Стан перемикача сповіщень.</li>
+      <li>Ваші налаштовані правила-фільтри (віддзеркалюються на сервер лише для оцінки, поки сповіщення ввімкнено).</li>
+      <li>Прапорець, що ви бачили disclaimer та релізні нотатки кожної версії.</li>
+    </ul>
+
+    <h2>3. Які дані ми НЕ збираємо</h2>
+    <ul>
+      <li>Ім'я, email, номер телефону, ідентифікатори облікового запису.</li>
+      <li>Геолокацію, контакти, фото, календар, файли чи інший персональний контент.</li>
+      <li>Історію перегляду чи активність поза цим застосунком.</li>
+      <li>Дані фінансових рахунків чи адреси криптогаманців.</li>
+      <li>Device fingerprints, рекламні ідентифікатори або IDFA.</li>
+    </ul>
+
+    <h2>4. Як використовуються дані</h2>
+    <ul>
+      <li>APNs токен використовується виключно для доставки push-сповіщень, що спрацьовують від ваших правил-фільтрів.</li>
+      <li>Ваші правила передаються на наш сервер, щоб двигун правил оцінював їх на живих ринкових даних. Вони прив'язані до вашого токену в оперативній пам'яті сервера і використовуються лише для ваших власних сповіщень.</li>
+      <li>Ми не проводимо аналітики, таргетингу реклами чи поведінкового профілювання.</li>
+    </ul>
+
+    <h2>5. Сторонні сервіси</h2>
+    <ul>
+      <li><strong>Apple Push Notification service</strong> — доставляє push-сповіщення. Регулюється політикою приватності Apple.</li>
+      <li><strong>Публічні API Binance та MEXC</strong> — джерело ринкових даних. Ми запитуємо публічні дані про ціни, обсяги й контракти з цих API на нашому сервері. <strong>Жодної персональної інформації від вас цим сервісам не передається.</strong></li>
+    </ul>
+
+    <h2>6. Зберігання даних</h2>
+    <p>Ваш APNs токен і правила-фільтри зберігаються в оперативній пам'яті сервера лише поки у вас встановлено Застосунок і ввімкнені сповіщення. Якщо ви вимикаєте сповіщення чи видаляєте застосунок, сервер припиняє спроби доставки push. Серверне сховище — тільки in-memory, воно втрачається при будь-якому рестарті сервісу і ніколи не записується на диск чи в базу.</p>
+
+    <h2>7. Ваші права</h2>
+    <ul>
+      <li>Вимкнути push-сповіщення у будь-який час у налаштуваннях Застосунку або в системних Налаштуваннях iOS.</li>
+      <li>Видалити Застосунок, щоб відкликати токен і правила з сервера.</li>
+      <li>Звернутися до нас (контакти нижче), щоб запитати видалення будь-яких даних, які у нас залишились.</li>
+    </ul>
+
+    <h2>8. Приватність дітей</h2>
+    <p>Застосунок не орієнтований на дітей до 13 років (16 у ЄС), і ми свідомо не збираємо персональну інформацію таких користувачів.</p>
+
+    <h2>9. Зміни політики</h2>
+    <p>Якщо ця політика зміниться суттєво, ми оновимо дату «Last updated» вище і повідомимо про зміни в Застосунку. Продовження користування після оновлення означає згоду з новою редакцією.</p>
+
+    <h2>10. Контакти</h2>
+    <p>Якщо у вас є питання щодо цієї політики або ви хочете скористатись будь-яким із прав вище, напишіть нам:</p>
+    <p><a href="mailto:nosalskyine@gmail.com">nosalskyine@gmail.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 Signals. This policy applies to Signals iOS application only.
+  </footer>
+</div>
+</body>
+</html>
